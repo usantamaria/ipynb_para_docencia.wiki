@@ -13,8 +13,8 @@ Cómo instalar en Windows
     Una vez instalado, debemos actualizar el paquete. Para ello ejecutar en la linea de comandos:
 
 ```bash
-$ **conda** update conda
-$ **conda** update anaconda
+$ conda update conda
+$ conda update anaconda
 ```
    
    2- Una vez instalado Anaconda necesitamos la instalación de Jupyter. Jupyter es un proyecto nacido en el año 2014 que busca ser una plataforma de apoyo interactiva para la computación científica a través de todos los lenguajes de programación. En este momento se encuentra disponible entre otros Python y R. A continuación, en el siguiente link se puede encontrar toda la documentación necesaria, entre ella su sencilla instalación: [Documentación Jupyter](http://jupyter.readthedocs.org/en/latest/index.html).
