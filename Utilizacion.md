@@ -8,3 +8,8 @@ Lo primero que debemos tener claro es que la interacción con IPython Notebook s
 $ ipython notebook
 ```
 
+Esto nos permitirá acceder a una ventada del siguiente estilo:
+
+
+
+
