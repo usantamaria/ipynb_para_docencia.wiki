@@ -10,6 +10,6 @@ $ ipython notebook
 
 Esto nos permitirá acceder a una ventada del siguiente estilo:
 
-![Delorean Prueba](/images/delorean.jpg)
+![Delorean Prueba](images/delorean.jpg)
 
 
