@@ -10,8 +10,8 @@ En caso de encontrar errores, dependiendo de su grado de conocimiento:
 * Envie un [correo](mailto:sebastian.flores@usm.cl) avisandonos del error.
 
 ## Consideraciones de instalación y utilización ##
-* [Instalacion](https://github.com/usantamaria/ipynb_para_docencia/wiki/Instalacion)
-* [Utilizacion](https://github.com/usantamaria/ipynb_para_docencia/wiki/Utilizacion)
+* [Instalación](https://github.com/usantamaria/ipynb_para_docencia/wiki/Instalacion)
+* [Utilización](https://github.com/usantamaria/ipynb_para_docencia/wiki/Utilizacion)
 
 ## Notebooks disponibles ##
 Se encuentran en el siguiente [link](https://github.com/usantamaria/ipynb_para_docencia)
