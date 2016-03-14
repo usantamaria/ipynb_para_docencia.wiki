@@ -48,7 +48,8 @@ Una vez realizado lo anterior en la términal se debe copiar la siguiente instur
  $bash Anaconda2-2.5.0-Linux-x86_64.sh (versión Python 2.7)
  $bash Anaconda3-2.5.0-Linux-x86_64.sh (versión Python 3.5)
 ```     
-              (el comando bash debe ir independiente si la términal trabaja con Bash-Shell)
+
+(el comando bash debe ir independiente si la términal trabaja con Bash-Shell)
 
 Otro punto a tener en cuenta es si se desea instalar la versión de 32-bit o 64-bit, que depenederá de las características del equipo.
 Una forma alternativa de realizar lo anterior (para usuarios de Linux) es la siguiente:
