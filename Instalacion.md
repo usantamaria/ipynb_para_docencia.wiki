@@ -61,7 +61,7 @@ Una forma alternativa de realizar lo anterior (para usuarios de Linux) es la sig
 ```
    (pip es un sistema de gestión usado para instalar y administrar paquetes de softwares escritos en Python)
 
-* ya hecho lo anterior, pip nos permitirá instalar los paquetes necesarios para Jupyter Notebook:
+* realizado lo anterior, pip nos permitirá instalar los paquetes necesarios para Jupyter Notebook:
 
 ```bash  
  $pip install upgrade
